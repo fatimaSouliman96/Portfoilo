@@ -16,7 +16,7 @@ export default function AboutText() {
                 </p>
 
                 <a
-                    href="/Fatima Marwan Souliman.pdf"
+                    href="/FATIMA MARWAN SOULIMAN, Front end developer (1).pdf"
                     download
                     className="inline-block mt-6 px-6 py-2 bg-purple-600 hover:bg-purple-700 text-white rounded-lg transition font-medium"
                 >
