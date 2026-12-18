@@ -2,7 +2,7 @@
 
 A modern, interactive personal portfolio website designed to showcase my front-end projects, technical skills, professional background, and provide a seamless way for recruiters and clients to get in touch.
 
-🔗 **Live Demo:** [https://portfoilo-zeta-seven.vercel.app/about]
+🔗 **Live Demo:** [https://portfoilo-zeta-seven.vercel.app/]
 
 
 ## ✨ Key Features
